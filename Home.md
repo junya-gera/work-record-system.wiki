@@ -1,1 +1,1 @@
-Welcome to the work-record-system wiki!
+* [[Wiki テスト]]
